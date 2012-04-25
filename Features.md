@@ -1,0 +1,18 @@
+## Movement
+Critter Captors main feature is GPS based movement. Movement is accomplished by polling GPS, and moving the camera the appropriate delta. GPS can, however, be slow to update sometimes. The game is supposed to be centered around travel and general straightforward movement, thus, I added a smooth factor using [EWMA](http://en.wikipedia.org/wiki/Moving_average#Exponential_moving_average) which weighted the new data .1 (same with azimuth/heading changes). This made it so the user didn't jump quite so harshly, or look frantically around as the compass decided what value it would settle on.
+
+If the user did not want to use GPS, they could turn it off and use input from the device. There are many ways to do this, firstly, movement and turning from touching the edges of the device. If the user touches the top of the screen, he will move forward a factor of how far from the center he touched. Thus if he touches at the extreme top, he will move forward the maximum amount. As one touches the edges of the screen, the camera will turn the appropriate scaled amount as well. This provides one alternative to GPS.
+
+Alternatively, one may enable the accelerometer in the options screen. This allows the user to tilt the device on its x axis (pitch) to move forward and backward. Conceivably one may extend this to turn if the device is rotated on its z axis (roll).
+
+## Heightmap
+Critter Captors features a heightmap that is downloaded upon entering the game world. GPS is polled, and upon getting a reliable fix (where the difference is not greater than some arbitrary threshold), many threads are spawned to query usgs data, described [here (link)](http://gisdata.usgs.gov/xmlwebservices2/elevation_service.asmx). This is called in WorldLocationUtil:99. Initially I was just using the java API, however, it could not handle redirects
+ and thus I went with [Apache's HttpComponents](http://hc.apache.org/index.html), both implemented in HTMLUtil.
+
+After getting back the list of heights, a simple terrain chunk was built. After leaving the chunk area, one will be on flat land again, and as an extension I started on a quad tree based terrain that could throw out distant chunks. That was out of the scope of the project, however, but the skeleton still exists in QuadTerrainNode. A very simple and fast query is done to retrieve heights, and the user, creatures, and architecture is ground clamped for simplicity.
+
+## Android gestures
+Gestures were also included, to be used during battle. When you engaged a creature in battle, the main fight screen would appear. If the user should choose to use an ability, and the option was enabled to use complex gestures, then the user could swipe the screen in a fashion resembling a stored gesture. Currently these are not documented anywhere, but every creature begins with tackle, which takes up the whole screen and looks like a giant upside down V.
+
+The user's input is analyzed, and a score is generated (from the android gestures system). This is interpreted by the game as an "effectiveness" gesture, meaning you commanded and trained your creature well, and performed the ability with great skill. This will scale the damage by a factor of up to 1.25, potentially increasing damage by 25%! A poor gesture will lose some damage, up to about 15%. The algorithms for these are generated from [regression analysis](http://en.wikipedia.org/wiki/Regression_analysis) on [wolfram alpha](http://www.wolframalpha.com/examples/RegressionAnalysis.html)
+## Camera 0,0,0 cached
