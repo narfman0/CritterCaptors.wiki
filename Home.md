@@ -6,4 +6,8 @@ The game is played on a mobile device, and as the user travels to new areas, may
 
 Critter captors is very similar to [pokemon](http://en.wikipedia.org/wiki/Pok%C3%A9mon) on many levels: traveling, capturing, leveling. What pokemon is not: an engulfing 3d augmented reality experience. Critter captors seeks to provide a similar experience in a more rich and beautiful world. The engine is open source, with placeholder artwork, so any aspiring developers can carry a torch a different way, while this project will host the art on private blasted studios llc asset repository servers for freemium model implementation. 
 
-CritterCaptors source uses [libgdx](http://code.google.com/p/libgdx) for pc/android cross platform development and is current licensed under the [beerware](http://en.wikipedia.org/wiki/Beerware) license. Current art is creative commons (refer to contributors/authors file in repository) and future art license/funding pending.
+[Features](Features)
+
+[License](License)
+
+[Tech](Tech)
