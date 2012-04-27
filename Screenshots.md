@@ -1,4 +1,4 @@
-There are three higher level screens in the game, the main screen, the base screen, and the fight screen. 
+There are four higher level screens in the game, the main screen, the world map, the base, and the fight screen. 
 
 ## Main Menu
 The main screen is used to set a variety of options and start new / load saved characters. Each character may have a set of creatures and bases. 
@@ -24,3 +24,28 @@ To change options, from the main menu, hit the "Options" button. You will be pre
 
 ### Load
 The character is saved upon performing a variety of actions and may be loaded from the main screen. After selecting the desired character, hitting "load" will immediately insert the character in game.
+
+## World Map
+The world map shows the where the user is in relation to creatures nearby. It has a (optional) realistic terrain downloaded from gis data and displays an in-game menu at all times. Movement is (optionally) based on GPS changes and (optionally) touch screen data.
+
+### Creatures
+Creatures roam the world map and spawn at intervals. Their spawning depends on where the user is geographically and depends on the type of area the user is in based on GPS. They will roam randomly until the player gets close, at which point the game will transition to the fight screen to engage the creature. 
+
+### In-game Menu
+The menu allows the user to transition to various functional and informative areas in the game. If the player wants a quick glance at the current status of his creatures, he may hit the creatures button. It shows health, experience, and status effects of currently held creatures. The base menu can build a base if the player is far from a base and has enough money, or can make the player take refuge in the base, transitioning to the base screen. One may also exit back to the main menu.
+
+## Base
+A base is the players refuge from the war torn world. It has a variety of utility functions.
+
+### Creatures
+Shows the current status of the creatures, health, other owned creatures, and allows for creature manipulation. If one wishes to swap out creatures, then on the first "Active Creatures" page, one would click on the creature then click "Deactivate." Clicking next to see the creature inventory (outside of currently active creatures), one may chose a replacement, then click "Activate" then choose where the creature will be placed. If the creature is placed in the upper left slot, it is considered your prime creature, and will lead the way in your battles with future creatures. While in the base, the player may also sell the creature on the market and take an in depth look at his stats.
+
+### Heal All
+An important feature of the base is rest. The player may Heal All creatures to max out their health and remove any status effects.
+
+### Upgrades
+Each base has two features which are worth managing.
+
+1. Monster Retardant - will scale the power of creatures found in the wild according to how close the player is to the base. It retards their growth, effectively lowering their level to a manageable difficulty. This allows the player to scout out nearby the base in the beginning, then travel out further as they get more powerful. If the player has more than one base, they may disable the retardant, as long as one is still active somewhere. This allows for manipulation of enemy encounters, as one may build a base very far away, enable that retardant, and disable their commonly traversed retardant to always encounter creatures of a higher difficulty.
+
+2. Virtual Reality Simulator - every time a creature is fought, the data is saved for later perusal. Using the VR simulator, the player may battle again those fought in the wild in the past. Spending money to upgrade the simulator allows for tougher versions of the creatures to be fought, increasing their level.
