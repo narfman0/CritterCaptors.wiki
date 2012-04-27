@@ -10,4 +10,6 @@ Critter captors is very similar to [pokemon](http://en.wikipedia.org/wiki/Pok%C3
 
 [License](wiki/License)
 
+[Screenshots](wiki/Screenshots)
+
 [Tech](wiki/Tech)
