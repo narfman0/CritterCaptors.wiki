@@ -1,10 +1,11 @@
-There are four higher level screens in the game, the main screen, the world map, the base, and the fight screen. 
+There are four higher level screens in the game, the main menu, the world map, the base, and the fight screen. 
 
 ## Main Menu
 The main screen is used to set a variety of options and start new / load saved characters. Each character may have a set of creatures and bases. 
 
 ### New Game
 New game allows the user to select which starting creature they want and enter the game world. The character's name may also be chosen, and will be saved/loaded with the given filename in XML format.
+
 ### Options
 To change options, from the main menu, hit the "Options" button. You will be presented with a number of on/off type options. These options are saved immediately and will be reloaded each session.
 
@@ -49,3 +50,18 @@ Each base has two features which are worth managing.
 1. Monster Retardant - will scale the power of creatures found in the wild according to how close the player is to the base. It retards their growth, effectively lowering their level to a manageable difficulty. This allows the player to scout out nearby the base in the beginning, then travel out further as they get more powerful. If the player has more than one base, they may disable the retardant, as long as one is still active somewhere. This allows for manipulation of enemy encounters, as one may build a base very far away, enable that retardant, and disable their commonly traversed retardant to always encounter creatures of a higher difficulty.
 
 2. Virtual Reality Simulator - every time a creature is fought, the data is saved for later perusal. Using the VR simulator, the player may battle again those fought in the wild in the past. Spending money to upgrade the simulator allows for tougher versions of the creatures to be fought, increasing their level.
+
+## Fight Screen
+The fight screen allows the user to view the current state of the battle between his creature(s) and the opponent(s). It contains two small windows, one near the opponent, and one near the player's creature, which displays the creature name, current level, current health (out of their maximum health), and the creature's status effects. The menu in the bottom allows the user to select a few actions during battle.
+
+### Fight
+Fighting allows the user to engage in battle with the opposing creature. One may choose a variety of attacks which may bring status ailment(s) and/or damage to the opposing creature. The creature's speed is compared and whoever is faster attacks first. After choosing fight, if complex gestures have been activated, the user may perform a gesture representing the ability the creature should use in his battle with the opponent. Otherwise, clicking on the button corresponding to the action the user wishes to take will perform the action and a few informational screens pop up briefly displaying amount of health lost by both creatures and any status changes incurred. After this, the actions menu is brought back.
+
+### Capture
+If the creature's health has been brought low enough, the player may wish to try to capture the creature. Capturing the creature brings the creature into the active creatures list of the player, or if full, into the player's creature inventory back at the base. Stocking up on creatures is important to having a well rounded creature lineup, and provides boasting rights claiming to have captured that many more creatures. If the creature is weak enough and the player's simulated roll is high enough, the creature is caught. If not, an informational window shows the likelihood of capture along with that iteration's roll. It often takes more than three tries even after injured to capture a critter, so don't give up! 
+
+### Creatures
+If the player wishes to swap out creatures during battle, go right ahead. Sometimes a different creature will fare better, or the creatures health may have been whittled to low, or for a thrill a new creature may just be fun. Either way, a new creature may be swapped out at any time, however, the opponent will be able to attack as swapping creatures uses up your turn for that round. 
+
+### Run
+Run away to world map. 
